@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RefGuage: an independent research project on watch interest</title>
+<meta name="description" content="RefGuage is an independent research project that tracks public interest in luxury watch brands and reference numbers, using official APIs and open data.">
+<style>
+:root{--bg:#fff;--fg:#111;--mut:#5a5e63;--line:#d9d9d9;--red:#e4002b;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--fg:#f2f2f2;--mut:#a6a9ad;--line:#333}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 "Helvetica Neue",Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:56px 24px 96px}
+.mark{font:800 26px/1 "Arial Narrow","Helvetica Neue",Arial,sans-serif;text-transform:uppercase;border-left:6px solid var(--red);padding-left:12px}
+h1{font:800 clamp(44px,9vw,84px)/.95 "Arial Narrow","Helvetica Neue",Arial,sans-serif;text-transform:uppercase;margin:48px 0 24px;letter-spacing:-.01em}
+h2{font:800 30px/1.05 "Arial Narrow","Helvetica Neue",Arial,sans-serif;text-transform:uppercase;margin:56px 0 12px}
+p{margin:0 0 16px;max-width:62ch}
+.lead{font-size:21px;color:var(--mut)}
+dl{margin:0;border-top:1px solid var(--line)}
+dt{font-weight:700;padding-top:14px}
+dd{margin:0;padding:2px 0 14px;border-bottom:1px solid var(--line);color:var(--mut);max-width:62ch}
+ul{padding-left:20px;margin:0 0 16px;max-width:62ch}
+li{margin:6px 0}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+footer{margin-top:72px;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<div class="mark">RefGuage</div>
+<h1>Which watches are people paying attention to?</h1>
+<p class="lead">RefGuage is an independent research project. It measures public interest in luxury watch brands and individual reference numbers, and compares each one with its own past.</p>
+
+<h2>What it does</h2>
+<p>Collectors and dealers have good price data but little insight into attention: which references are gaining interest and which are cooling. RefGuage collects public signals from several sources, puts them on a common footing, and shows how many of them agree.</p>
+
+<h2>How interest is measured</h2>
+<dl>
+<dt>Coverage</dt><dd>How many videos or articles mention a brand or reference in a given week.</dd>
+<dt>Breadth</dt><dd>How many different channels or publishers covered it, which is harder for one source to inflate.</dd>
+<dt>Reach</dt><dd>Typical views, using medians so that one viral video can’t skew the result.</dd>
+<dt>Engagement</dt><dd>Comments and similar responses.</dd>
+<dt>Change against its own history</dt><dd>Each brand or reference is compared with its own earlier weeks, so overall popularity doesn’t drown out real movement.</dd>
+</dl>
+
+<h2>Where the data comes from</h2>
+<p>The project uses official interfaces and open data only.</p>
+<ul>
+<li>YouTube Data API, in use now for coverage, channel and view counts.</li>
+<li>Wikimedia page views, planned, for long-run baselines on brands and model families.</li>
+<li>Google Trends API, applying for alpha access, for search interest including reference numbers.</li>
+<li>Open news coverage data, planned.</li>
+</ul>
+
+<h2>How sources are treated</h2>
+<p>Sites that prohibit automated collection are not scraped. Where a forum or publisher could be a useful source, the project asks for permission first. Every figure is meant to show where it came from and how confident the estimate is. The project does not collect or publish personal data about people who post or comment.</p>
+
+<h2>Status</h2>
+<p>Early prototype. The demonstration pages use sample data only, and nothing on them should be read as real market information. The project is run by an independent developer and mechanical engineer.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:christoffer.hansen46@gmail.com">christoffer.hansen46@gmail.com</a></p>
+
+<footer>RefGuage is not affiliated with any watch brand. Brand and model names are used only to identify the subjects of the research.</footer>
+</main>
+</body>
+</html>
